@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box
+}
+
+ :root {
+    --accent: #b75a3c;
+    --dark: #222;
+    --muted: #666;
+    --bg: #faf8f6
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+    line-height: 1.5;
+    color: var(--dark);
+    background: var(--bg);
+    margin: 0
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+img {
+    max-width: 100%;
+    display: block
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0
+}
+
+.brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dark)
+}
+
+#nav-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 1.25rem
+}
+
+.main-nav a {
+    margin-left: 1rem;
+    color: var(--muted)
+}
+
+.main-nav a.reserve {
+    background: var(--accent);
+    color: white;
+    padding: .5rem .75rem;
+    border-radius: 6px;
+    margin-left: 1rem
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    margin-bottom: 2rem
+}
+
+.hero-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    opacity: .95
+}
+
+.hero-content {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    mix-blend-mode: normal
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    margin: 0 0 .5rem;
+    color: var(--dark)
+}
+
+.tagline {
+    background: rgba(255, 255, 255, 0.9);
+    display: inline-block;
+    padding: .25rem .5rem;
+    border-radius: 6px;
+    color: var(--muted)
+}
+
+.cta {
+    display: inline-block;
+    margin-top: .75rem;
+    background: var(--accent);
+    color: #fff;
+    padding: .6rem 1rem;
+    border-radius: 6px
+}
+
+.about {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: 1rem
+}
+
+.menu {
+    margin-bottom: 2rem
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem
+}
+
+.menu-card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px
+}
+
+.menu-card h3 {
+    margin-top: 0
+}
+
+.gallery {
+    margin-bottom: 2rem
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px
+}
+
+.gallery-grid img {
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px
+}
+
+.contact {
+    background: #fff;
+    padding: 1.25rem;
+    border-radius: 8px;
+    margin-bottom: 2rem
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column
+}
+
+.contact label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: .5rem
+}
+
+.contact button {
+    background: var(--accent);
+    color: #fff;
+    padding: .5rem .75rem;
+    border: 0;
+    border-radius: 6px
+}
+
+.map-wrap iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    border: 0;
+    border-radius: 6px
+}
+
+.site-footer {
+    background: #fff;
+    padding: 1rem 0;
+    border-top: 1px solid #eee
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+
+/* Responsive */
+
+@media (max-width:900px) {
+    .menu-grid {
+        grid-template-columns: 1fr 1fr
+    }
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+    .about-grid {
+        grid-template-columns: 1fr
+    }
+    .contact-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+@media (max-width:700px) {
+    #nav-toggle {
+        display: block
+    }
+    .main-nav {
+        display: none;
+        position: absolute;
+        right: 1rem;
+        top: 60px;
+        background: #fff;
+        padding: 0.75rem;
+        border-radius: 8px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, .08)
+    }
+    .main-nav a {
+        display: block;
+        margin: .5rem 0
+    }
+    .hero-image {
+        height: 220px
+    }
+    .hero-content {
+        position: static;
+        transform: none;
+        padding: 1rem;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.85));
+        color: var(--dark)
+    }
+}
